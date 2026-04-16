@@ -181,3 +181,34 @@ footer p{color:var(--text2);font-size:.8rem}
 .card-stack{width:290px;height:195px}
 .sc:nth-child(1),.sc:nth-child(2),.sc:nth-child(3){width:270px;height:160px}
 }
+
+@media(max-width:350px){
+  .stats{
+    display: grid;
+    grid-template-columns:repeat(2, 1fr);
+  
+
+  }
+   
+  .hero-h1{
+    font-size: 1.7rem;
+     
+  }
+  .hero-p{
+    width: fit-content;
+  }
+  .hero-content{
+    width: 90vw;
+    display: flex;
+    flex-direction:column;
+    align-items: flex-start;
+    justify-content:left;
+    
+
+  }
+  /* .hero-visual{
+    margin-top: -4rem; 
+    padding-top: -4rem;
+  } */
+}
+
